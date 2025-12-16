@@ -1,0 +1,111 @@
+.menu-page {
+    padding: var(--spacing-3xl) 0;
+    background-color: var(--color-bg);
+    margin-bottom: var(--spacing-3xl);
+}
+
+.menu-intro {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.menu-intro .section-title {
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 1rem;
+    margin-bottom: var(--spacing-md);
+    position: relative;
+    display: inline-block;
+}
+
+.menu-intro .section-title::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: var(--color-primary);
+    margin: 8px auto 0;
+}
+
+.menu-intro .lead-text {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+/* Menu Cards */
+.menu-buttons-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-xl);
+    justify-content: center;
+}
+
+.menu-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
+}
+
+.menu-card-content {
+    background-color: var(--color-surface);
+    background-size: cover;
+    background-position: center;
+    padding: var(--spacing-3xl) var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    height: 100%;
+    min-height: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-card-link:hover .menu-card-content {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--color-primary);
+}
+
+.menu-card-content h3 {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.menu-card-content .card-desc {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    margin: 0;
+    z-index: 1;
+}
+
+.menu-card-content .link-text {
+    color: var(--color-primary);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    margin-top: auto;
+    z-index: 1;
+    transition: background-color 0.3s ease;
+}
+
+.menu-card-link:hover .link-text {
+    background-color: var(--color-primary);
+    color: #fff;
+}

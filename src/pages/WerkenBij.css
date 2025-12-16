@@ -1,0 +1,45 @@
+.werkenbij-section {
+    margin-bottom: var(--spacing-3xl);
+}
+
+.vacancy-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+    margin-bottom: var(--spacing-3xl);
+}
+
+@media (min-width: 768px) {
+    .vacancy-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .vacancy-grid.reverse {
+        direction: rtl;
+    }
+
+    .vacancy-grid.reverse>* {
+        direction: ltr;
+    }
+}
+
+.vacancy-text {
+    padding: var(--spacing-md);
+}
+
+.vacancy-image {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    object-fit: cover;
+    max-height: 600px;
+}
+
+.vacancy-title {
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: var(--spacing-md);
+}
